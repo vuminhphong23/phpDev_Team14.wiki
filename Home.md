@@ -1,29 +1,30 @@
 Welcome to the phpDev_Team14 wiki!
-Members:
+# Members:
+
 1. Vũ Minh Phong
 2. Nguyễn Đức Anh
 
-Đề tài:
-
-Introduction:
+# Đề tài:
+Đề tài 9. Xây dựng Website giới thiệu tour du lịch và đặt tour trực tuyến
+# Introduction:
 Why ? What ? How ?
 
-UML project
+# UML project
 Sơ đồ cấu trúc (Structural Diagram)
 
 Sơ đồ chi tiết (Behavioral Diagram) (sequence diagram, activity diagram...)
 
-Database:
+# Database:
 (6 bước)
 
-Analysis
+# Analysis
 Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
 Quan hệ giữa các thực thể
 Xác định các trường khóa của các thực thể
 Xác định các miền giá trị cho các trường
 Chuẩn hóa CSDL, 3NF
 Sử dụng hệ quản lý CSDL để xây dựng thực thể, thuộc tính, liên hệ
-Web Developments:
+# Web Developments:
 Technologies Front end: Back end: Database:
 Chức năng chính 2.1 What ? Why ? How ?
 Tải file
@@ -31,7 +32,7 @@ Hiện thị file
 Registration
 CRUD môn học và tài liệu
 Satistics
-Web Deployment:
+# Web Deployment:
 Deploy web on Heroku
 Link (URL) project on Heroku
 Note: Nộp bài tập lớn:
