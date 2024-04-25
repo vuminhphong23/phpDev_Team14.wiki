@@ -21,7 +21,11 @@ Sơ đồ cấu trúc (Structural Diagram)
 Sơ đồ chi tiết (Behavioral Diagram) (sequence diagram, activity diagram...)
 
 # Database:
-(6 bước)
+## Xác định các thành phần dữ liệu
+## Chia nhỏ các thành phần dữ liệu ra thành các phần nhỏ nhất mà hệ thống sử dụng
+## Xác định các bảng và các cột
+## Xác định khóa chính, khóa ngoại và mối quan hệ
+## Kiểm tra cấu trúc cơ sở dữ liệu được thiết kế với qui định chuẩn hóa
 
 # Analysis
 Thông tin cá nhân (Entity), gồm thuộc tính, trường gì (Fields, properties)
