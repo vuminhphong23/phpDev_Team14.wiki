@@ -27,8 +27,7 @@ Xây dựng một trang web giới thiệu tour du lịch và đặt tour trực
 ### 3. Tìm kiếm và tích hợp các hệ thống đặt tour:
 * Nghiên cứu các hệ thống có sẵn: Đánh giá các hệ thống quản lý tour và các API cung cấp khả năng tích hợp đặt tour trực tuyến.
 * Lựa chọn và tích hợp hệ thống: Chọn hệ thống phù hợp và tích hợp chúng vào trang web, đảm bảo tính năng đặt tour hoạt động mượt mà và an toàn.
-### 4. Tối ưu hóa SEO và tiếp thị trực tuyến:
-* Tối ưu hóa SEO: Sử dụng các kỹ thuật SEO như tối ưu từ khóa, tối ưu hóa meta tags và xây dựng liên kết để tăng thứ hạng trang web trên các công cụ tìm kiếm.
+### 4. Tiếp thị trực tuyến:
 * Tiếp thị nội dung: Tạo nội dung chất lượng và hấp dẫn để thu hút và giữ chân khách hàng. Điều này có thể bao gồm viết blog, viết mô tả tour, và chia sẻ thông tin du lịch hữu ích.
 ### 5. Kiểm tra và tối ưu hóa:
 * Kiểm tra chức năng: Tiến hành kiểm thử đầy đủ để đảm bảo rằng mọi chức năng trên trang web hoạt động đúng và mượt mà.
