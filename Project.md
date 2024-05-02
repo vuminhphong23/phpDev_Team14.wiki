@@ -16,21 +16,21 @@ Trong thời đại số hóa ngày nay, internet đã trở thành nguồn thô
 ## What
 Xây dựng một trang web giới thiệu tour du lịch và đặt tour trực tuyến là việc tạo ra một nền tảng trực tuyến để cung cấp thông tin về các điểm đến du lịch, các gói tour, và cho phép khách hàng đặt tour một cách thuận tiện qua internet. Trang web này sẽ hiển thị thông tin chi tiết về các điểm đến, lịch trình, dịch vụ đi kèm, giá cả, và cung cấp khả năng đặt tour trực tuyến ngay trên trang web.
 ## How
-### Phân tích nhu cầu và đối tượng khách hàng:
+1. ### Phân tích nhu cầu và đối tượng khách hàng:
 * Tiến hành nghiên cứu thị trường: Thu thập thông tin về thị trường du lịch, xu hướng du lịch, và hành vi của khách hàng tiềm năng.
 * Xác định đối tượng khách hàng: Phân tích các đặc điểm chung của khách hàng mục tiêu như độ tuổi, sở thích du lịch, và nguồn tài chính.
 * Thiết lập mục tiêu: Xác định mục tiêu cụ thể cho trang web, bao gồm mục tiêu về lượng truy cập, doanh thu, và tỷ lệ chuyển đổi.
-### Thiết kế và phát triển trang web:
+2. ### Thiết kế và phát triển trang web:
 * Thu thập yêu cầu: Xác định các yêu cầu chức năng và giao diện người dùng dựa trên nhu cầu của khách hàng và nghiên cứu thị trường.
 * Thiết kế giao diện người dùng (UI): Tạo ra các bản thiết kế giao diện người dùng sơ bộ để đảm bảo sự hài lòng của khách hàng.
 * Phát triển trang web: Sử dụng các công nghệ phát triển phổ biến như HTML, CSS, JavaScript và framework như React hoặc Angular để xây dựng trang web.
-### Tìm kiếm và tích hợp các hệ thống đặt tour:
+3. ### Tìm kiếm và tích hợp các hệ thống đặt tour:
 * Nghiên cứu các hệ thống có sẵn: Đánh giá các hệ thống quản lý tour và các API cung cấp khả năng tích hợp đặt tour trực tuyến.
 * Lựa chọn và tích hợp hệ thống: Chọn hệ thống phù hợp và tích hợp chúng vào trang web, đảm bảo tính năng đặt tour hoạt động mượt mà và an toàn.
-### Tối ưu hóa SEO và tiếp thị trực tuyến:
+4. ### Tối ưu hóa SEO và tiếp thị trực tuyến:
 * Tối ưu hóa SEO: Sử dụng các kỹ thuật SEO như tối ưu từ khóa, tối ưu hóa meta tags và xây dựng liên kết để tăng thứ hạng trang web trên các công cụ tìm kiếm.
 * Tiếp thị nội dung: Tạo nội dung chất lượng và hấp dẫn để thu hút và giữ chân khách hàng. Điều này có thể bao gồm viết blog, viết mô tả tour, và chia sẻ thông tin du lịch hữu ích.
-### Kiểm tra và tối ưu hóa:
+5. ### Kiểm tra và tối ưu hóa:
 * Kiểm tra chức năng: Tiến hành kiểm thử đầy đủ để đảm bảo rằng mọi chức năng trên trang web hoạt động đúng và mượt mà.
 * Thu thập phản hồi: Mời người dùng thử nghiệm và khách hàng để đánh giá trải nghiệm của họ và thu thập phản hồi để cải thiện trang web.
 * Tối ưu hóa hiệu suất: Theo dõi hiệu suất trang web, bao gồm tốc độ tải trang và tỷ lệ chuyển đổi, và thực hiện các điều chỉnh cần thiết để cải thiện hiệu suất.
